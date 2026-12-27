@@ -4,6 +4,10 @@ Keeps the clock of a Samsung smart oven in sync with your Windows PC, using the
 SmartThings API. Handles summer/winter time automatically. Pure PowerShell:
 nothing to install.
 
+> **Since December 2026** the SmartThings API needs a paid plan, so this script
+> gets HTTP 402 on free accounts. See [CHANGELOG.md](CHANGELOG.md) for a free
+> alternative: a SmartThings rule that sets the clock from the SmartThings cloud.
+
 ## Why
 
 Samsung ovens connected to SmartThings can drift or keep the wrong time after a
